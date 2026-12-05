@@ -1344,7 +1344,7 @@ public class ItemOptions {
                 .setColorProvider(colorProvider)
                 .setPadding(dp(8))
                 .setHasPadding(true)
-                .setRadius(dp(14)));
+                .setRadius(dp(18)));
         }
         return this;
     }
@@ -1354,7 +1354,7 @@ public class ItemOptions {
         if (layout instanceof ActionBarPopupWindow.ActionBarPopupWindowLayout) {
             layout.setBackground(
                 new BlurringShader.StoryBlurDrawer(blurManager, layout, BlurringShader.StoryBlurDrawer.BLUR_TYPE_MENU_BACKGROUND)
-                    .makeDrawable(offsetX + ox + layout.getX(), offsetY + oy + layout.getY(), baseDrawable, dp(14))
+                    .makeDrawable(offsetX + ox + layout.getX(), offsetY + oy + layout.getY(), baseDrawable, dp(18))
             );
         } else {
             for (int i = 0; i < layout.getChildCount(); ++i) {
@@ -1362,7 +1362,7 @@ public class ItemOptions {
                 if (child instanceof ActionBarPopupWindow.ActionBarPopupWindowLayout) {
                     child.setBackground(
                         new BlurringShader.StoryBlurDrawer(blurManager, child, BlurringShader.StoryBlurDrawer.BLUR_TYPE_MENU_BACKGROUND)
-                            .makeDrawable(offsetX + ox + layout.getX() + child.getX(), offsetY + oy + layout.getY() + child.getY(), baseDrawable, dp(14))
+                            .makeDrawable(offsetX + ox + layout.getX() + child.getX(), offsetY + oy + layout.getY() + child.getY(), baseDrawable, dp(18))
                     );
                 }
             }
@@ -1759,7 +1759,7 @@ public class ItemOptions {
                 .setColorProvider(BlurredBackgroundProviderImpl.scrimMenuBackground(resourcesProvider))
                 .setPadding(dp(8))
                 .setHasPadding(true)
-                .setRadius(menuGlassRadius > 0 ? menuGlassRadius : dp(14));
+                .setRadius(menuGlassRadius > 0 ? menuGlassRadius : dp(18));
             if (menuGlassShadowAlpha >= 0) bg.setShadowAlpha(menuGlassShadowAlpha);
 
             bg.setSourceOffset(X + this.translateX, Y + this.translateY);
@@ -1775,7 +1775,7 @@ public class ItemOptions {
                         .setColorProvider(BlurredBackgroundProviderImpl.scrimMenuBackground(resourcesProvider))
                         .setPadding(dp(8))
                         .setHasPadding(true)
-                        .setRadius(menuGlassRadius > 0 ? menuGlassRadius : dp(14));
+                        .setRadius(menuGlassRadius > 0 ? menuGlassRadius : dp(18));
                     if (menuGlassShadowAlpha >= 0) ib.setShadowAlpha(menuGlassShadowAlpha);
                     ib.setSourceOffset(ox + island.getLeft(), oy + island.getTop());
                     island.addOnLayoutChangeListener((v, l, t, r, b, ol, ot, or, obm) -> ib.setSourceOffset(ox + l, oy + t));
