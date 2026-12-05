@@ -1418,7 +1418,7 @@ public class ItemOptions {
     public void setupSelectors() {
         if (layout == null) return;
         // [NEWS-ADS] The first and last items' ripples round as the menu does (its glass radius when one is set).
-        final int r = menuGlassRadius > 0 ? Math.round(menuGlassRadius / AndroidUtilities.density) : 12;
+        final int r = menuGlassRadius > 0 ? Math.round(menuGlassRadius / AndroidUtilities.density) : 14;
 
         for (int j = 0; j < layout.getChildCount(); ++j) {
             View child = j == layout.getChildCount() - 1 ? lastLayout : layout.getChildAt(j);
