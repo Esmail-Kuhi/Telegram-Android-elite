@@ -499,7 +499,7 @@ public class ActionBarMenuItem extends FrameLayout {
         if (subMenuFactory != null) {
             popupLayout.setBackground(subMenuFactory.create(popupLayout, true)
                     .setColorProvider(subMenuProvider)
-                    .setRadius(dp(14))
+                    .setRadius(dp(18))
                     .setPadding(dp(8)));
         }
 
@@ -839,7 +839,7 @@ public class ActionBarMenuItem extends FrameLayout {
         if (popupLayout != null && subMenuFactory != null) {
             popupLayout.setBackground(subMenuFactory.create(popupLayout, true)
                     .setColorProvider(subMenuProvider)
-                    .setRadius(dp(14))
+                    .setRadius(dp(18))
                     .setPadding(dp(8)));
         }
     }
@@ -988,7 +988,7 @@ public class ActionBarMenuItem extends FrameLayout {
                 if (subMenuFactory != null) {
                     frameLayout.setBackground(subMenuFactory.create(popupLayout, true)
                         .setColorProvider(subMenuProvider)
-                        .setRadius(dp(14))
+                        .setRadius(dp(18))
                         .setPadding(dp(8))
                         .setHasPadding(true));
                 } else {
