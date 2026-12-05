@@ -54,7 +54,7 @@ public class ActionBarMenuSubItem extends FrameLayout implements Theme.Colorable
     private android.graphics.ColorFilter appliedIconFilter;
     private Drawable appliedSelectorBackground;
 
-    int selectorRad = 14;
+    int selectorRad = 16;
     boolean top;
     boolean bottom;
 
