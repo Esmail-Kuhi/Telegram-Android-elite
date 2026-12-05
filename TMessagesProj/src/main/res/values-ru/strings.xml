@@ -147,7 +147,7 @@
     <string name="CancelPasswordResetNo">НЕТ</string>
     <string name="CancelReset">Отменить сброс</string>
     <string name="CancelEmailQuestionTitle">Прервать установку</string>
-    <string name="TurnPasswordOffPassport">Все данные, сохранённые в Вашем Telegram Elite Passport, будут потеряны.</string>
+    <string name="TurnPasswordOffPassport">Все данные, сохранённые в Вашем Telegram Passport, будут потеряны.</string>
     <string name="PasswordHint">Подсказка</string>
     <string name="PasswordHintDescription">Если хотите, укажите подсказку для пароля.</string>
     <string name="PasswordHintPlaceholder">Подсказка</string>
