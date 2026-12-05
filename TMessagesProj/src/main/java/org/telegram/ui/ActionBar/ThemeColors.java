@@ -26,7 +26,7 @@ public class ThemeColors {
         defaultColors[key_dialogBackgroundGray] = 0xfff0f0f0;
         defaultColors[key_dialogTextBlack] = DEFAULT_BLACK_TEXT;
         defaultColors[key_dialogTextLink] = 0xff7c3aed;
-        defaultColors[key_dialogLinkSelection] = 0x3362a9e3;
+        defaultColors[key_dialogLinkSelection] = 0x338b5cf6;
         defaultColors[key_dialogTextBlue] = 0xff8b5cf6;
         defaultColors[key_dialogTextBlue2] = 0xffa78bfa;
         defaultColors[key_dialogTextBlue4] = 0xff8b5cf6;
