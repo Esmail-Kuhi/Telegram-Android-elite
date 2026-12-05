@@ -91,7 +91,7 @@
     <string name="WidgetShortcuts">Atalhos</string>
     <string name="WidgetLoggedOff">A conta foi removida.</string>
     <!--notification-->
-    <string name="NotificationMessageGiftCode">%1$s te enviou um Código de Presente de %2$s de Telegram Elite Premium</string>
+    <string name="NotificationMessageGiftCode">%1$s te enviou um Código de Presente de %2$s de Telegram Premium</string>
     <string name="NotificationMessageGiveaway">%1$s te enviou um sorteio de %2$sx assinaturas do Premium de \n%3$sm</string>
     <string name="NotificationMessageChannelGiveaway">%1$s postou um sorteio de %2$s assinaturas do Premium de %3$s meses</string>
     <string name="NotificationMessageChatGiveaway">%1$s enviou um sorteio de %3$sx assinaturas Premium de %4$sm no grupo %2$s</string>
@@ -273,7 +273,7 @@
     <string name="ALongTimeAgo">visto há muito tempo</string>
     <string name="NewMessageTitle">Nova Mensagem</string>
     <string name="InviteFriendsHelp">Selecione os contatos para convidar ao Telegram Elite</string>
-    <string name="InviteToTelegram">CONVIDAR PARA O TELEGRAM</string>
+    <string name="InviteToTelegram">CONVIDAR PARA O TELEGRAM ELITE</string>
     <string name="ShareTelegram">Compartilhar o Telegram Elite...</string>
     <string name="UpdateContactsTitle">Atualizar contatos?</string>
     <string name="UpdateContactsMessage">O Telegram Elite detectou muitos contatos não sincronizados, deseja sincronizá-los agora? Escolha \'OK\' se você está usando seu próprio celular, cartão SIM e conta do Google.</string>
@@ -812,7 +812,7 @@
     <string name="CancelPasswordResetNo">NÃO</string>
     <string name="CancelReset">Cancelar redefinição</string>
     <string name="CancelEmailQuestionTitle">Desistir da configuração</string>
-    <string name="TurnPasswordOffPassport">Todos os dados salvos no seu Telegram Elite Passport serão perdidos.</string>
+    <string name="TurnPasswordOffPassport">Todos os dados salvos no seu Telegram Passport serão perdidos.</string>
     <string name="PasswordHint">Dica da senha</string>
     <string name="PasswordHintDescription">Você pode criar uma dica opcional para sua senha.</string>
     <string name="PasswordHintPlaceholder">Dica</string>
@@ -1026,7 +1026,7 @@
     <string name="UpdateTelegram">Atualize o Telegram Elite</string>
     <string name="UpdateAppAlert">Desculpe, seu Telegram Elite está desatualizado e não consegue atender a este pedido. Por favor, atualize o Telegram Elite.</string>
     <string name="InvalidPhoneNumber">Número de telefone inválido. Por favor, verifique o número e tente de novo.</string>
-    <string name="PleaseLoginPassport">Por favor, entre com sua conta do Telegram Elite para usar o Telegram Elite Passport.</string>
+    <string name="PleaseLoginPassport">Por favor, entre com sua conta do Telegram Elite para usar o Telegram Passport.</string>
     <string name="BannedPhoneNumber">Este número de telefone está banido.</string>
     <string name="CodeExpired">Código expirado. Por favor, comece de novo.</string>
     <string name="WrongCodeTitle">Código incorreto</string>
