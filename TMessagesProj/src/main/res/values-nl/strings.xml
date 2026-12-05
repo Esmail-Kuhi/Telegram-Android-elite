@@ -127,7 +127,7 @@
     <string name="ExternalFolderInfo">Blader door je externe opslag</string>
     <string name="SearchMusic">Zoek muziek</string>
     <!--notification-->
-    <string name="NotificationMessageGiftCode">%1$s heeft je een cadeaucode voor %2$s Telegram Elite Premium gestuurd</string>
+    <string name="NotificationMessageGiftCode">%1$s heeft je een cadeaucode voor %2$s Telegram Premium gestuurd</string>
     <string name="NotificationMessageGiveaway">%1$s heeft je een winactie voor %2$s premium-abonnementen van %3$s maanden gestuurd</string>
     <string name="NotificationMessageChannelGiveaway">%1$s is een winactie voor %2$s premium-abonnementen van %3$s maanden gestart</string>
     <string name="NotificationMessageChatGiveaway">%1$s heeft een winactie voor %3$s premium-abonnementen van %4$s maanden naar de groep %2$s gestuurd</string>
@@ -802,7 +802,7 @@
     <string name="CancelPasswordResetNo">NEE</string>
     <string name="CancelReset">Reset annuleren</string>
     <string name="CancelEmailQuestionTitle">Instellen annuleren</string>
-    <string name="TurnPasswordOffPassport">Alle gegevens in je Telegram Elite Passport zullen verloren gaan.</string>
+    <string name="TurnPasswordOffPassport">Alle gegevens in je Telegram Passport zullen verloren gaan.</string>
     <string name="PasswordHint">Wachtwoordhint</string>
     <string name="PasswordHintDescription">Je kunt een optionele hint voor je wachtwoord instellen.</string>
     <string name="PasswordHintPlaceholder">Hint</string>
@@ -875,7 +875,7 @@
     <string name="UpdateTelegram">Telegram Elite bijwerken</string>
     <string name="UpdateAppAlert">Je gebruikt een verouderde versie van Telegram Elite, deze kan dit verzoek niet verwerken. Werk Telegram Elite bij.</string>
     <string name="InvalidPhoneNumber">Ongeldig telefoonnummer, controleer het nummer en probeer opnieuw.</string>
-    <string name="PleaseLoginPassport">Log in op Telegram Elite om Telegram Elite Passport te gebruiken.</string>
+    <string name="PleaseLoginPassport">Log in op Telegram Elite om Telegram Passport te gebruiken.</string>
     <string name="BannedPhoneNumber">Dit nummer is geblokkeerd.</string>
     <string name="CodeExpired">Code verlopen, probeer het opnieuw.</string>
     <string name="WrongCodeTitle">Verkeerde code</string>
