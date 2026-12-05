@@ -685,11 +685,11 @@ public class ThemeColors {
         defaultColors[key_contacts_inviteText] = 0xffffffff;
 
         defaultColors[key_login_progressInner] = 0xffe1eaf2;
-        defaultColors[key_login_progressOuter] = 0xff62a0d0;
+        defaultColors[key_login_progressOuter] = 0xff8b5cf6;
 
         defaultColors[key_picker_enabledButton] = 0xff8b5cf6;
         defaultColors[key_picker_disabledButton] = 0xff999999;
-        defaultColors[key_picker_badge] = 0xff29b6f7;
+        defaultColors[key_picker_badge] = 0xff7c3aed;
         defaultColors[key_picker_badgeText] = 0xffffffff;
 
         defaultColors[key_chat_botSwitchToInlineText] = 0xff4391cc;
