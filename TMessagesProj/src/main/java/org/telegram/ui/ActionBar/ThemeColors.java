@@ -11,8 +11,9 @@ import java.util.HashMap;
 
 public class ThemeColors {
 
-    public static final int TELEGRAM_COLOR = 0xFF8B5CF6;        // -14509328
-    public static final int TELEGRAM_COLOR_TEXT = 0xFF7C3AED;   // -14054705
+    // Telegram Elite primary accent palette.
+    public static final int TELEGRAM_COLOR = 0xFF8B5CF6;
+    public static final int TELEGRAM_COLOR_TEXT = 0xFF7C3AED;
     public static final int DEFAULT_BLACK_TEXT = 0xFF1A1D21;   // -15065823
 
     private static SparseArray<String> colorKeysMap;
