@@ -286,8 +286,8 @@
     <string name="ALongTimeAgo">마지막으로 접속한 지 오래됨</string>
     <string name="NewMessageTitle">메시지 보내기</string>
     <string name="InviteFriendsHelp">텔레그램 초대장을 보낼 연락처를 선택하세요</string>
-    <string name="InviteToTelegram">텔레그램으로 초대</string>
-    <string name="ShareTelegram">텔레그램 공유하기...</string>
+    <string name="InviteToTelegram">Telegram Elite로 초대</string>
+    <string name="ShareTelegram">Telegram Elite 공유하기...</string>
     <string name="UpdateContactsTitle">연락처를 업데이트할까요?</string>
     <string name="UpdateContactsMessage">텔레그램이 아직 동기화되지 않은 여러 연락처를 찾아냈습니다. 연락처를 동기화하시겠습니까? 본인의 기기, SIM 카드와 Google 계정을 사용하는 중이라면 \'확인\'을 누르십시오.</string>
     <string name="SortedByName">이름순으로 정렬</string>
@@ -295,7 +295,7 @@
     <string name="AddContactByPhone">%1$s 추가</string>
     <string name="PhoneNumberSearch">전화번호</string>
     <string name="NoContactsYet">아직 텔레그램에 연락처가 없습니다</string>
-    <string name="NoContactsYetLine1">친구를 텔레그램으로 초대해보세요</string>
+    <string name="NoContactsYetLine1">친구를 Telegram Elite로 초대해보세요</string>
     <string name="NoContactsYetLine2">주위에 대화할 사람들을 찾아보세요</string>
     <string name="NoContactsYetLine3">아이디를 통해 사람들을 찾아보세요</string>
     <string name="NewContactAlertTitle">새로운 연락처</string>
@@ -442,7 +442,7 @@
     <string name="AskButton">봉사자에게 질문하기</string>
     <string name="TelegramFAQ">자주 묻는 질문</string>
     <string name="TelegramFaq">자주 묻는 질문</string>
-    <string name="TelegramFeatures">텔레그램 기능 소개</string>
+    <string name="TelegramFeatures">Telegram Elite 기능 소개</string>
     <string name="TelegramFeaturesUrl">https://t.me/TelegramTipsKo</string>
     <string name="AddAccount">계정 추가</string>
     <string name="SelectAccount">계정을 선택하세요</string>
@@ -589,7 +589,7 @@
     <string name="DirectShareInfo">안드로이드 공유 메뉴에 최근 대화방을 표시합니다</string>
     <string name="Emoji">이모지</string>
     <string name="LargeEmoji">큰 이모지</string>
-    <string name="TelegramVersion">Android용 텔레그램 %1$s</string>
+    <string name="TelegramVersion">Android용 Telegram Elite %1$s</string>
     <string name="DebugMenu">디버그 메뉴</string>
     <string name="DebugMenuLongPress">디버그 메뉴로 이동하려면 길게 눌러주세요</string>
     <string name="DebugSendLogs">로그 보내기</string>
@@ -651,7 +651,7 @@
     <string name="UseProxySponsorInfo">이 채널은 회원님의 프록시 서버로 인해 나타났습니다. 채널을 대화방 목록에서 제거하려면, 텔레그램 설정 &gt; 데이터 및 저장소에서 프록시 사용을 해제하세요.</string>
     <string name="UseProxyInfo">SOCKS5 프록시 설정입니다.</string>
     <string name="UseProxyTelegramInfo">MTProto 프록시 설정입니다.</string>
-    <string name="UseProxyTelegramInfo2">이 프록시를 사용하시면 후원 채널이 대화방 목록에 표시될 수 있습니다. 회원님의 텔레그램 트래픽은 전혀 공개되지 않습니다.</string>
+    <string name="UseProxyTelegramInfo2">이 프록시를 사용하시면 후원 채널이 대화방 목록에 표시될 수 있습니다. 회원님의 Telegram Elite 트래픽은 전혀 공개되지 않습니다.</string>
     <string name="UseProxyForCalls">전화에 프록시 사용</string>
     <string name="UseProxyForCallsInfo">프록시 서버는 통화 품질을 저하시킬 수 있습니다.</string>
     <string name="ConnectingToProxyEnable">사용</string>
@@ -716,7 +716,7 @@
     <string name="AuthAnotherClientOk">인증되었습니다</string>
     <string name="AuthAnotherClientDownloadClientUrl">https://desktop.telegram.org/</string>
     <string name="AuthAnotherWebClientUrl">https://web.telegram.org/</string>
-    <string name="AuthAnotherClientInfo1">컴퓨터에 텔레그램을 다운로드하세요\n*desktop.telegram.org*.</string>
+    <string name="AuthAnotherClientInfo1">컴퓨터에 Telegram Elite를 다운로드하세요\n*desktop.telegram.org*.</string>
     <string name="AuthAnotherClientInfo2">QR 코드를 받으려면 텔레그램 데스크탑을 실행하세요.</string>
     <string name="AuthAnotherClientInfo3">회원님의 계정을 연결하려면 QR 코드를 스캔하세요.</string>
     <string name="AuthAnotherClientUrl">이 코드는 누군가가 회원님의 텔레그램 계정에 로그인할 수 있도록 하는 데 사용될 수 있습니다.\n\n텔레그램 로그인을 인증하려면, 설정 &gt; 기기 &gt; QR 코드 스캔으로 이동하여 코드를 스캔해 주세요.</string>
@@ -781,7 +781,7 @@
     <string name="DisablePasscodeConfirmMessage">정말 암호를 비활성화 하겠습니까?</string>
     <string name="DisablePasscodeTurnOff">끄기</string>
     <string name="EnterNewPasscode">새 암호를 입력하세요</string>
-    <string name="EnterYourTelegramPasscode">텔레그램 암호 입력</string>
+    <string name="EnterYourTelegramPasscode">Telegram Elite 암호 입력</string>
     <string name="AutoLock">자동 잠금</string>
     <string name="AutoLockInfo">일정 시간이 지나면 암호를 묻게 됩니다.</string>
     <string name="AutoLockInTime">%1$s 뒤</string>
@@ -926,7 +926,7 @@
     <string name="DeleteAll">모두 삭제</string>
     <string name="StopLoadingTitle">로딩을 중단할까요?</string>
     <string name="StopLoading">불러오기를 중단할까요?</string>
-    <string name="UpdateTelegram">텔레그램을 업데이트하세요</string>
+    <string name="UpdateTelegram">Telegram Elite를 업데이트하세요</string>
     <string name="UpdateAppAlert">죄송합니다. 텔레그램 앱이 최신 버전이 아니기에 이 요청을 받을 수 없습니다. 텔레그램을 업데이트해 주세요.</string>
     <string name="InvalidPhoneNumber">전화번호가 잘못되었습니다. 번호를 확인하여 다시 시도해 주세요.</string>
     <string name="PleaseLoginPassport">텔레그램 패스포트를 사용하려면 텔레그램 계정에 로그인해 주세요.</string>
