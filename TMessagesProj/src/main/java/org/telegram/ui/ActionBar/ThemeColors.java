@@ -197,8 +197,8 @@ public class ThemeColors {
         defaultColors[key_actionBarActionModeDefaultIcon] = DEFAULT_BLACK_TEXT; // key_windowBackgroundWhiteBlackText
         defaultColors[key_actionBarDefaultTitle] = DEFAULT_BLACK_TEXT;
         defaultColors[key_actionBarDefaultSubtitle] = 0xff79817e;       // key_windowBackgroundWhiteGrayText
-        defaultColors[key_actionBarDefaultSelector] = 0x121a1d21;
-        defaultColors[key_actionBarWhiteSelector] = 0x121a1d21;
+        defaultColors[key_actionBarDefaultSelector] = 0x148b5cf6;
+        defaultColors[key_actionBarWhiteSelector] = 0x148b5cf6;
         defaultColors[key_actionBarDefaultSearch] = DEFAULT_BLACK_TEXT;
         defaultColors[key_actionBarDefaultSearchPlaceholder] = 0xff79817e;
         defaultColors[key_actionBarDefaultSubmenuItem] = DEFAULT_BLACK_TEXT;
