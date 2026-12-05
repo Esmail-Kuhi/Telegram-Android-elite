@@ -160,7 +160,7 @@
     <string name="CancelPasswordResetNo">НІ</string>
     <string name="CancelReset">Скасувати скидання</string>
     <string name="CancelEmailQuestionTitle">Перервати увімкнення</string>
-    <string name="TurnPasswordOffPassport">Усі дані, збережені в Telegram Elite Passport, буде втрачено.</string>
+    <string name="TurnPasswordOffPassport">Усі дані, збережені в Telegram Passport, буде втрачено.</string>
     <string name="PasswordHint">Підказка пароля</string>
     <string name="PasswordHintDescription">За бажанням ви можете додати підказку до пароля.</string>
     <string name="PasswordHintPlaceholder">Підказка</string>
